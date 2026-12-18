@@ -25,7 +25,7 @@ jobs:
 
       - name: EXE bouwen met PyInstaller
         run: |
-          pyinstaller --onefile --windowed --name "GarfieldArchief" garfield_gui.py
+          pyinstaller --onefile --windowed --name "GarfieldArchief" garfield_gui_multilang.py
 
       - name: EXE uploaden als Artifact
         uses: actions/upload-artifact@v4
